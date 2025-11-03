@@ -13,7 +13,7 @@ import com.example.post5.databinding.ActivityMainBinding
 
 // Pastikan nama kelas sesuai dengan nama file
 class MainActivity : AppCompatActivity() {
-
+//
     private lateinit var binding: ActivityMainBinding
     private val viewModel: PostViewModel by viewModels()
 
